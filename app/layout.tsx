@@ -1,21 +1,28 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import "@fontsource-variable/figtree";
 import "@fontsource/ibm-plex-mono/500.css";
+import { NAME, ROLE, SITE_URL } from "@/lib/site";
 
+const title = `${NAME} · ${ROLE}`;
 const description =
-  "Aishat Muhammed is a content marketer and community manager who helps brands make complex ideas easier to understand through audience-focused content, research, and storytelling.";
+  "Aishat Muhammed is a content writer and marketer who helps brands make complex ideas easier to understand through audience-focused content, research and storytelling.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(`${SITE_URL}/`),
   title: {
-    default: "Aishat Muhammed · Content marketer",
-    template: "%s · Aishat Muhammed",
+    default: title,
+    template: `%s · ${NAME}`,
   },
   description,
-  openGraph: {
-    title: "Aishat Muhammed · Content marketer",
-    description,
-    type: "website",
-  },
+  applicationName: NAME,
+  authors: [{ name: NAME, url: SITE_URL }],
+  creator: NAME,
+  robots: { index: true, follow: true },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 // Page openings ripple out from where you clicked. Each page's CSS opts in to cross-document view

@@ -470,7 +470,7 @@ export default function TalkShelfView() {
                   </button>
                 </div>
                 <p className="t-body-l">
-                  Aishat Muhammed is a content marketer and community manager who helps brands make complex ideas easier to understand through audience-focused content, research, and storytelling. She has spoken at several events since 2023 on community building, open source, Web3 education, and career growth in tech.
+                  Aishat Muhammed is a content writer and marketer who helps brands make complex ideas easier to understand through audience-focused content, research, and storytelling. She has spoken at several events since 2023 on community building, open source, Web3 education, and career growth in tech.
                 </p>
               </div>
               <div className="bio-card">
@@ -485,7 +485,7 @@ export default function TalkShelfView() {
                   </button>
                 </div>
                 <p className="t-body-l">
-                  Aishat Muhammed is a content marketer and community manager whose work sits at the intersection of storytelling, technology, and audience understanding. With a background in software development and community management, she brings a people-first perspective to communicating complex ideas and creating opportunities for participation. Her experience spans content marketing, developer education, and community programmes across Web3, institutional tokenization, and open source. Since 2023, she has spoken at several events, sharing practical knowledge about community building, open source, Web3 education, and navigating early careers in tech.
+                  Aishat Muhammed is a content writer and marketer whose work sits at the intersection of storytelling, technology, and audience understanding. With a background in software development and community management, she brings a people-first perspective to communicating complex ideas and creating opportunities for participation. Her experience spans content marketing, developer education, and community programmes across Web3, institutional tokenization, and open source. Since 2023, she has spoken at several events, sharing practical knowledge about community building, open source, Web3 education, and navigating early careers in tech.
                 </p>
               </div>
             </div>

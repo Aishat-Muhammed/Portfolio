@@ -116,7 +116,7 @@ export default function HomeView() {
           <div className="stack" style={{flex: "1 1 520px", minWidth: "0", maxWidth: "640px", gap: "var(--space-cluster)"} as React.CSSProperties}>
             <p className="t-label">
               <span className="label-dot" aria-hidden="true" />
-              Content marketer + community manager
+              Content Writer {"&"} Marketer
             </p>
             <h1 id="hero-title" className="t-display">
               Helping brands{" "}
