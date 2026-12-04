@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   authors: [{ name: NAME, url: SITE_URL }],
   creator: NAME,
   robots: { index: true, follow: true },
+  verification: { google: "DrZ75qpTBuemdmkLv5KIAQ0LPBOddI2Puul6FAI9GNI" },
 };
 
 export const viewport: Viewport = {
