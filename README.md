@@ -45,12 +45,14 @@ Pictures in the design canvas have addresses like `/_blob/85889cd…`. The site 
 
 ## Put it online
 
+The live site is on Vercel at **https://aishatmuhammed.vercel.app**, and that address is the default for canonical URLs, the sitemap and `robots.txt` (see `lib/site.ts`). If the site moves, set `NEXT_PUBLIC_SITE_URL` to the new address.
+
 `npm run build` creates the whole site in the `out` folder. Any static host works:
 
 - **Vercel** (easiest): import this GitHub repo at vercel.com/new and keep the default settings.
 - **Netlify:** drag the `out` folder onto app.netlify.com/drop.
 - **GitHub Pages:** the site would live at `aysha-py.github.io/Portfolio/`, so build it with that folder name:
-  `NEXT_PUBLIC_BASE_PATH=/Portfolio npm run build`, then publish the `out` folder.
+  `NEXT_PUBLIC_BASE_PATH=/Portfolio NEXT_PUBLIC_SITE_URL=https://aysha-py.github.io npm run build`, then publish the `out` folder.
 
 ## How it's put together
 

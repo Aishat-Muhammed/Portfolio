@@ -2,7 +2,7 @@ import { BASE } from "./base";
 
 // The live address of the site, used for canonical URLs, the sitemap and social previews.
 // Set NEXT_PUBLIC_SITE_URL when the site moves (for example to a custom domain).
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? `https://aysha-py.github.io${BASE}`).replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? `https://aishatmuhammed.vercel.app${BASE}`).replace(/\/$/, "");
 
 export const NAME = "Aishat Muhammed";
 export const ROLE = "Content Writer & Marketer";
@@ -32,6 +32,8 @@ export const PROFILES = [
   "https://ripplesandreverie.substack.com/",
   "https://medium.com/@this_aishah_",
   "https://dev.to/aysha",
+  "https://hashnode.com/@thisaishah",
+  "https://github.com/Aishat-Muhammed",
 ];
 
 // Title, description, canonical URL and social preview for one page. `path` is the page's route, e.g. "/work/".
